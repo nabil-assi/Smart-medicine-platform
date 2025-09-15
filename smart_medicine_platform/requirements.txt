@@ -1,0 +1,2 @@
+# Required Python libraries for Smart Medicine Donation Platform
+matplotlib
